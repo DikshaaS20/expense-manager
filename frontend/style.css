@@ -1,0 +1,261 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container, .dashboard {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    gap: 10px;
+}
+
+.card {
+    background: #667eea;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #764ba2;
+    color: white;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Title */
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #ff7e5f;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 6px rgba(102,126,234,0.5);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #5a67d8, #6b46c1);
+}
+
+.container {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+/* Back Link */
+a[href="index.html"] {
+    display: inline-block;
+    margin-top: 15px;
+    color: #667eea;
+    font-weight: bold;
+}
+
+/* Expense List */
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+/* Expense Item */
+li {
+    background: #f4f4f4;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* Delete Button */
+li button {
+    background: #e53e3e;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+li button:hover {
+    background: #c53030;
+}
+
+/* Paragraph (About page) */
+p {
+    color: #555;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+/* List container */
+.list-container {
+    margin-top: 15px;
+}
+
+/* Expense list */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Expense item */
+li {
+    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px; /* Bigger text */
+    font-weight: 500;
+    color: #333;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* Buttons inside list */
+li button {
+    margin-left: 5px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* Edit button */
+li button:first-child {
+    background: #38a169;
+}
+
+li button:first-child:hover {
+    background: #2f855a;
+}
+
+/* Delete button */
+li button:last-child {
+    background: #e53e3e;
+}
+
+li button:last-child:hover {
+    background: #c53030;
+}
+
+/* Back button */
+.back-btn {
+    display: inline-block;
+    margin-top: 15px;
+    color: #667eea;
+    font-weight: bold;
+    font-size: 16px;
+}
+/* Dashboard Layout */
+.dashboard {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    width: 600px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Subtitle */
+.subtitle {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Cards container */
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+/* Individual card */
+.card {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 30%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Buttons section */
+.actions button {
+    margin: 8px;
+    width: 30%;
+}

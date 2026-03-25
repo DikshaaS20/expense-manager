@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>Expense Manager</h1>
+    <p class="subtitle">Track smarter, spend wiser 💡</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Spent</h3>
+            <p id="totalExpense">₹0</p>
+        </div>
+        <div class="card">
+            <h3>This Month</h3>
+            <p id="monthlyExpense">₹0</p>
+        </div>
+        <div class="card">
+            <h3>Today</h3>
+            <p id="todayExpense">₹0</p>
+        </div>
+    </div>
+
+    <div id="insightsBox" class="insight-box"></div>
+
+    <div class="actions">
+        <a href="add.html"><button>Add Expense</button></a>
+        <a href="view.html"><button>View Expenses</button></a>
+        <a href="about.html"><button>About</button></a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>loadDashboard();</script>
+
+</body>
+</html>

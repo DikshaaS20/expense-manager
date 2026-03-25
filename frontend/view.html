@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Expenses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>All Expenses</h1>
+
+    <input type="date" id="filterDate">
+    <button onclick="filterByDate()">Filter</button>
+    <button onclick="loadExpenses()">Reset</button>
+
+    <h3 id="monthlyTotal">Total This Month: ₹0</h3>
+
+    <ul id="expenseList"></ul>
+
+    <a href="index.html">⬅ Back</a>
+</div>
+
+<script src="script.js"></script>
+<script>loadExpenses();</script>
+
+</body>
+</html>
